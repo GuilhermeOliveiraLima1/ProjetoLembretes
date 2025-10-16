@@ -82,7 +82,7 @@
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "com.google.services.firebase.aqiPopupShown": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "last_opened_file_path": "C:/Users/guilh/Desktop/ADS/Dispositivos moveis projetos/trabalho n1/Trabalholembretes",
     "settings.editor.selected.configurable": "com.android.studio.ml.bot.mainConfigurable"
   }
@@ -252,7 +252,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="master" />
+                        <option value="main" />
                       </list>
                     </value>
                   </entry>
